@@ -18,9 +18,9 @@ Final-year CSE student at BMS College of Engineering, Bengaluru (graduating 2027
 - [Live demo](https://med-voice-afia.onrender.com/elder/FJ8uBWhh2cVQ5CTUUyPK2Q) · [Video](https://youtu.be/eC4Pf11Z2jo)
 - Built solo for the Gnani.ai Great Indian AI Internship Challenge
 
-**[FileSignal](https://github.com/punar4/filesignal)**: pre-filing GST and TDS checks for CA firms, built the day after a finance-automation founder described the problem at Bengaluru Tech Summit.
+**[FileSignal](https://github.com/punar4/filesignal)**: pre-filing GST and TDS checks for SME finance teams, built the day after a finance-automation founder described the problem at Bengaluru Tech Summit.
 - Matches a Tally/Zoho purchase register with GSTR-2B and checks TDS under section 393 of the new Income-tax Act; on a sample month it finds ₹51,660 of ITC on hold and ₹29,160 of missed TDS
-- [FileSignal Watch](https://github.com/punar4/filesignal-watch) alerts the team when the GST, income tax or TRACES portal is back up; no AI model, nothing stored; 17 tests
+- [FileSignal Watch](https://github.com/punar4/filesignal-watch) alerts the team when the GST, income tax or TRACES portal is back up; no AI model, nothing stored; 27 tests across both apps
 - Node.js, Express, Docker · [Live demo](https://filesignal.onrender.com) · [Watch](https://filesignal-watch.onrender.com)
 
 **Now**
