@@ -1,16 +1,29 @@
 ### Punarnava
 
 I build LLM and voice applications that you can measure, with evaluations, tests and safety checks, not just a demo.
-Final-year CSE student at BMS College of Engineering, Bengaluru (graduating 2027). Open to SDE and AI engineering roles, including 6-month internships from January 2027.
+Final-year CSE student at BMS College of Engineering, Bengaluru (graduating 2027). Open to SDE, AI engineering and FDE roles.
 
 **Stack:** Python, TypeScript, FastAPI, Node.js, React, PostgreSQL, Docker, pytest, NVIDIA Nemotron, MCP
 
-**[AR3](https://github.com/punar4/ar3/tree/paypal)**: decides what to do with a failed UPI, card or PayPal payment (retry, ask the customer, stop, or send to a person) and explains why. A rule table, NVIDIA Nemotron read twice, and 10 safety checks; the model diagnoses, code decides, and it acts only after a person approves.
-- 98% correct on 150 labelled UPI and card failures vs 31% for rules alone, with 0 unsafe retries vs 50 for retrying everything
-- 94–97% on 31 PayPal sandbox cases, 0 unsafe vs 11; also runs as an MCP tool for AI agents; 74 tests
-- Same models on two inference providers (Nebius, Isoquant): 149–150 of 150 decisions matched, about 3x faster and 3.5–4x cheaper on Isoquant
-- [PayPal demo](https://ar3-paypal.onrender.com/) · [UPI and card demo](https://ar3-payments.streamlit.app) · [Video](https://youtu.be/xibzvzKGmOY)
+**[AR3](https://github.com/punar4/ar3/tree/v3)**: a decision layer for failed UPI, card and PayPal payments. It decides what to do next (retry, reroute, ask the customer, stop, or send to a person) and explains why. A rule table, NVIDIA Nemotron read twice, and 17 safety checks; the model diagnoses, code decides, duplicate or pending payments are never retried, and it acts only after a person approves.
+- 98% correct on the 150-case design set vs 31% for rules alone, with 0 unsafe retries vs 50 for retrying everything
+- 81% correct on 286 held-out cases built from real public gateway error codes (first run; a fix for its 3 unsafe retries is in progress)
+- 94–97% on 31 PayPal sandbox cases, 0 unsafe vs 11; also runs as an MCP tool for AI agents
+- v3: security hardening (ledger, kill switch, signed decisions, rate limits) and a public demo API; 143 tests
+- Same models on two inference providers (Nebius, Isoquant): 83–85% on the 286 held-out cases on both; switching provider changed no more decisions than a rerun, at 3.4x lower cost on Isoquant
+- [Live demo](https://ar3-v3.onrender.com) · [PayPal demo](https://ar3-paypal.onrender.com/) · [UPI and card demo](https://ar3-payments.streamlit.app) · [Video](https://youtu.be/xibzvzKGmOY)
 - Built for the Nebius × NVIDIA Global AI Hackathon and the PayPal AI Hackathon
+
+In simple words: like an experienced bank clerk who looks at a bounced payment and tells you whether to try again, try another counter, or stop.
+
+**[NeuroRoute](https://github.com/punar4/neuroroute/tree/v2)**: a self-optimizing router for AI requests. For every request it picks the cheapest model that can handle it, escalates to a bigger one only when its confidence is low, and answers repeated questions from a cache with no model call.
+- Decides each route in 1.4 ms, before any model call; calibrated confidence with escalation, cost-aware planning, and a semantic cache
+- Security pass: admin-only request log, signed sessions, daily and per-session spend caps, upload checks, CSP; CI runs ruff, bandit and pip-audit; 81 tests
+- OpenAI-compatible API, runs fully offline in mock mode
+- [Live demo](https://neuroroute4.onrender.com) · [Video](https://youtu.be/tJ1UqWVmnC8)
+- Built for SNH'26 (SpectoV National Hackathon)
+
+In simple words: like a hospital front desk that sends a cold to the nurse and a heart problem to the specialist, so nobody waits and nobody overpays.
 
 **[MedVoice](https://github.com/punar4/med-voice)**: an elder presses one button, asks about their tablets in spoken Kannada, and hears the answer from their own confirmed prescription. Emergencies are checked first (one-tap 108), and no answer is AI-written.
 - 66% → 97% on 38 real voice clips after fixing general bugs, then 12/12 on unseen clips with every emergency caught; 140 tests
@@ -18,13 +31,22 @@ Final-year CSE student at BMS College of Engineering, Bengaluru (graduating 2027
 - [Live demo](https://med-voice-afia.onrender.com/elder/FJ8uBWhh2cVQ5CTUUyPK2Q) · [Video](https://youtu.be/eC4Pf11Z2jo)
 - Built solo for the Gnani.ai Great Indian AI Internship Challenge
 
-**[FileSignal](https://github.com/punar4/filesignal)**: pre-filing GST and TDS checks for SME finance teams, built the day after a finance-automation founder described the problem at Bengaluru Tech Summit.
+In simple words: like a grandchild who knows every tablet in the box and answers the same question patiently, every time.
+
+**[File Ready (part of FileSignal)](https://github.com/punar4/filesignal)**: pre-filing GST and TDS checks for SME finance teams, built the day after a finance-automation founder described the problem at Bengaluru Tech Summit.
 - Matches a Tally/Zoho purchase register with GSTR-2B and checks TDS under section 393 of the new Income-tax Act; on a sample month it finds ₹51,660 of ITC on hold and ₹29,160 of missed TDS
-- [FileSignal Watch](https://github.com/punar4/filesignal-watch) alerts the team when the GST, income tax or TRACES portal is back up; no AI model, nothing stored; 27 tests across both apps
-- Node.js, Express, Docker · [Live demo](https://filesignal.onrender.com) · [Watch](https://filesignal-watch.onrender.com)
+- Node.js, Express, Docker; 15 tests · [Live demo](https://filesignal.onrender.com)
+
+In simple words: like a proofreader who checks your tax papers before you hand them in.
+
+**[Portal Watch (part of FileSignal)](https://github.com/punar4/filesignal-watch)**: alerts the team when the GST, income tax or TRACES portal is back up, with quiet hours for the nightly GST maintenance window. No AI model, nothing stored.
+- Node.js, no dependencies; 12 tests · [Live demo](https://filesignal-watch.onrender.com)
+
+In simple words: like a friend who texts you the moment the government office reopens.
 
 **Now**
-- AR3: testing on a 286-case held-out set built from real public error codes
+- AR3: a rule fix for the 3 unsafe held-out cases, then held-out run 2
+- NeuroRoute: rerunning the benchmark on a larger set, and adding Isoquant as a provider
 - MedVoice: reminder calls at dose time, and testing with more voices
 - An eye-tracking reading assistant that reads aloud whatever you're looking at on screen
 - Learning: Building with the Claude API (Anthropic), Agentic AI (NVIDIA × Nebius)
