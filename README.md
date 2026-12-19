@@ -1,11 +1,15 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=52&duration=4000&pause=100000&color=FFFFFF&background=00000000&center=true&vCenter=true&width=900&height=70&lines=Punarnava+Viswanath" width="100%" alt="Punarnava Viswanath" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=52&duration=4000&pause=100000&color=FFFFFF&background=00000000&center=true&vCenter=true&width=900&height=70&lines=Punarnava+Viswanath" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=52&duration=4000&pause=100000&color=24292F&background=00000000&center=true&vCenter=true&width=900&height=70&lines=Punarnava+Viswanath" />
+    <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=52&duration=4000&pause=100000&color=24292F&background=00000000&center=true&vCenter=true&width=900&height=70&lines=Punarnava+Viswanath" width="100%" alt="Punarnava Viswanath" />
+  </picture>
   <br />
   <sub><b>Final-year CSE student · Builds LLM and voice applications with evaluations, tests and safety checks</b></sub>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=26&duration=2200&pause=1500&color=D4D4D4&background=00000000&center=true&vCenter=true&width=860&height=60&lines=%3E+building+AR3%2C+NeuroRoute%2C+MedVoice%2C+FileSignal.;%3E+4+projects+live.+391+tests." width="100%" alt="Animated introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=26&duration=2200&pause=1500&color=2F81F7&background=00000000&center=true&vCenter=true&width=860&height=60&lines=%3E+building+AR3%2C+NeuroRoute%2C+MedVoice%2C+FileSignal.;%3E+4+projects+live.+391+tests." width="100%" alt="Animated introduction" />
 </p>
 
 <p align="center">
