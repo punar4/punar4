@@ -51,7 +51,7 @@ punarnava = {
       <ul>
         <li><b>98%</b> on the 150-case design set vs 31% for rules alone; <b>0 unsafe</b> retries vs 50</li>
         <li><b>81%</b> on 286 held-out cases from real gateway error codes (first run)</li>
-        <li>94–97% on 31 PayPal sandbox cases; runs as an MCP tool; <b>143 tests</b></li>
+        <li>94–97% on 31 PayPal sandbox cases; runs as an MCP tool; <b>151 tests</b></li>
         <li>Nebius vs Isoquant on the same models: 83–85% on both, <b>3.4x cheaper</b> on Isoquant</li>
       </ul>
       <p><i>In simple words: like an experienced bank clerk who looks at a bounced payment and tells you whether to try again, try another counter, or stop.</i></p>
@@ -59,9 +59,9 @@ punarnava = {
         <code>Python</code> <code>FastAPI</code> <code>NVIDIA Nemotron</code> <code>PayPal API</code> <code>MCP</code>
       </p>
       <a href="https://github.com/punar4/ar3/tree/v3"><img src="https://img.shields.io/badge/GITHUB-171717?style=for-the-badge&logo=github&logoColor=white" alt="AR3 GitHub" /></a>
-      <a href="https://ar3-v3.onrender.com"><img src="https://img.shields.io/badge/LIVE_DEMO-3B82F6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="AR3 live demo" /></a>
+      <a href="https://ar3.punar4.workers.dev"><img src="https://img.shields.io/badge/LIVE_DEMO-3B82F6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="AR3 live demo" /></a>
       <a href="https://youtu.be/xibzvzKGmOY"><img src="https://img.shields.io/badge/VIDEO-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="AR3 video" /></a>
-      <br /><sub>Also: <a href="https://ar3-paypal.onrender.com/">PayPal demo</a> · <a href="https://ar3-payments.streamlit.app">UPI and card demo</a> · Built for the Nebius × NVIDIA Global AI Hackathon and the PayPal AI Hackathon</sub>
+      <br /><sub>Also: <a href="https://ar3-paypal.punar4.workers.dev">PayPal demo</a> · <a href="https://ar3-payments.streamlit.app">UPI and card demo</a> · Built for the Nebius × NVIDIA Global AI Hackathon and the PayPal AI Hackathon</sub>
     </td>
     <td width="50%" valign="top">
       <h3>🧭 <a href="https://github.com/punar4/neuroroute/tree/v2">NeuroRoute</a></h3>
@@ -78,7 +78,7 @@ punarnava = {
         <code>Python</code> <code>FastAPI</code> <code>kNN routing</code> <code>Semantic cache</code> <code>Docker</code>
       </p>
       <a href="https://github.com/punar4/neuroroute/tree/v2"><img src="https://img.shields.io/badge/GITHUB-171717?style=for-the-badge&logo=github&logoColor=white" alt="NeuroRoute GitHub" /></a>
-      <a href="https://neuroroute4.onrender.com"><img src="https://img.shields.io/badge/LIVE_DEMO-3B82F6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="NeuroRoute live demo" /></a>
+      <a href="https://neuroroute.punar4.workers.dev"><img src="https://img.shields.io/badge/LIVE_DEMO-3B82F6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="NeuroRoute live demo" /></a>
       <a href="https://youtu.be/tJ1UqWVmnC8"><img src="https://img.shields.io/badge/VIDEO-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="NeuroRoute video" /></a>
     </td>
   </tr>
@@ -96,7 +96,7 @@ punarnava = {
         <code>FastAPI</code> <code>React</code> <code>TypeScript</code> <code>Gnani Prisma + Timbre</code> <code>Postgres</code>
       </p>
       <a href="https://github.com/punar4/med-voice"><img src="https://img.shields.io/badge/GITHUB-171717?style=for-the-badge&logo=github&logoColor=white" alt="MedVoice GitHub" /></a>
-      <a href="https://med-voice-afia.onrender.com/elder/FJ8uBWhh2cVQ5CTUUyPK2Q"><img src="https://img.shields.io/badge/LIVE_DEMO-3B82F6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="MedVoice live demo" /></a>
+      <a href="https://medvoice.punar4.workers.dev"><img src="https://img.shields.io/badge/LIVE_DEMO-3B82F6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="MedVoice live demo" /></a>
       <a href="https://youtu.be/eC4Pf11Z2jo"><img src="https://img.shields.io/badge/VIDEO-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="MedVoice video" /></a>
     </td>
     <td width="50%" valign="top">
@@ -113,8 +113,8 @@ punarnava = {
       </p>
       <a href="https://github.com/punar4/filesignal"><img src="https://img.shields.io/badge/FILE_READY-171717?style=for-the-badge&logo=github&logoColor=white" alt="File Ready GitHub" /></a>
       <a href="https://github.com/punar4/filesignal-watch"><img src="https://img.shields.io/badge/PORTAL_WATCH-171717?style=for-the-badge&logo=github&logoColor=white" alt="Portal Watch GitHub" /></a>
-      <a href="https://filesignal.onrender.com"><img src="https://img.shields.io/badge/LIVE_DEMO-3B82F6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="File Ready live demo" /></a>
-      <a href="https://filesignal-watch.onrender.com"><img src="https://img.shields.io/badge/WATCH_DEMO-3B82F6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portal Watch live demo" /></a>
+      <a href="https://filesignal.punar4.workers.dev"><img src="https://img.shields.io/badge/LIVE_DEMO-3B82F6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="File Ready live demo" /></a>
+      <a href="https://filesignal-watch.punar4.workers.dev"><img src="https://img.shields.io/badge/WATCH_DEMO-3B82F6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portal Watch live demo" /></a>
     </td>
   </tr>
 </table>
@@ -139,7 +139,7 @@ punarnava = {
 
 ## 🏆 highlights
 
-- 🚀 **4 projects live** with public demos; **391 tests** across them (AR3 143, NeuroRoute 81, MedVoice 140, File Ready 15, Portal Watch 12)
+- 🚀 **4 projects live** with public demos; **399 tests** across them (AR3 151, NeuroRoute 81, MedVoice 140, File Ready 15, Portal Watch 12)
 - 🧪 AR3 tested on a **286-case held-out set** built from real public gateway error codes, alongside its 150-case design set
 - 🛡️ Security passes on AR3 (kill switch, signed decisions, rate limits) and NeuroRoute (signed sessions, spend caps, CI security scans)
 - 🏗️ Projects built for the Nebius × NVIDIA Global AI Hackathon, PayPal AI Hackathon, SNH'26 and the Gnani.ai Great Indian AI Internship Challenge
@@ -149,7 +149,7 @@ punarnava = {
 
 ## 🔭 now
 
-- AR3: a rule fix for the 3 unsafe held-out cases, then held-out run 2
+- AR3: a new web interface, then a fresh held-out test set
 - NeuroRoute: rerunning the benchmark on a larger set, and adding Isoquant as a provider
 - MedVoice: reminder calls at dose time, and testing with more voices
 
